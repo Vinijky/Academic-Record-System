@@ -1,4 +1,4 @@
-#Academic Record System 🚀
+##Academic Record System 🚀
 
 ###Languages
 The program asks whether you want to run it in Portuguese (PT) or English (EN). It adapts entirely to your language of choice.
