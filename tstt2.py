@@ -1,3 +1,8 @@
+from tstt import idioma
+
+idioma
+
+
 from tstt import Menu_cadastro
 
 menu_cadastro = Menu_cadastro
